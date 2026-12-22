@@ -1,11 +1,16 @@
 # JenkinsTestRepository
 
 # Release Notes
------
-22 December 2026
+---
+**Date:** 22 December 2026
+
+- Added central workflow for gh-pages and central repo template.
 
 -----
-02 February 2025
+**Date:** 02 February 2025
 
-for any query, please contact to:
-singh.devops2107@gmail.com
+- Sample Java Maven web application used for practicing Jenkins CI/CD builds.
+
+---
+
+For any query, please contact: [singh.devops2107@gmail.com](mailto:singh.devops2107@gmail.com)
