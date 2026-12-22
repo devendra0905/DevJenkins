@@ -1,17 +1,15 @@
 # JenkinsTestRepository
 
-Sample Java Maven web application used for practicing **Jenkins CI/CD** build and deployment practice, with automated **GitHub Pages (`gh-pages`)** release notes publishing and deployments.
+Sample Java Maven web application used for practicing **Jenkins CI/CD** build and deployments with automated **GitHub Pages (`gh-pages`)** release notes publishing and deployments.
 
 ## Repository Structure
+- `.github/workflows/` — Central reusable workflow deployment connected to CentralGitHubWorkflow
 - `src/main/webapp/` — Web application source files (`web.xml`, etc.)
 - `pom.xml` — Maven project configuration and build dependencies
-- `releasenotes.md` — Release notes automatically published to `gh-pages`
-- `.github/workflows/` — Central reusable workflow deployment connected to CentralGitHubWorkflow
 - `index.html` – Sample web page used for Jenkins build and deployment demos.
-- `releasenotes.md` – Tracks updates, pipeline changes, and repository revisions over time. Release notes automatically published to gh-pages
 - `README.md` – Repository overview and structure
+- `releasenotes.md` – Tracks updates, pipeline changes, and repository revisions over time. Release notes automatically published to gh-pages.
 
 ## Live Release Notes
 Deployed automatically via [`devendra0905/CentralGitHubWorkflow`](https://github.com/devendra0905/CentralGitHubWorkflow):
-`https://devendra0905.github.io/DevJenkins/`
-```[cite: 15]
+👉 [https://devendra0905.github.io/JenkinsTestRepository/](https://devendra0905.github.io/JenkinsTestRepository/)
