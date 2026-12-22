@@ -1,4 +1,4 @@
-# DevJenkins
+# JenkinsTestRepository
 
 Sample Java Maven web application repository used for **Jenkins CI/CD** build and deployment practice, with automated **GitHub Pages (`gh-pages`)** release notes publishing.
 
