@@ -2,12 +2,12 @@
 
 # Release Notes
 ---
-**Date:** 22 December 2026
+**Date** - **21 December 2026**
 
 - Added central workflow for gh-pages and central repo template.
 
 -----
-**Date:** 02 February 2025
+**Date** - **02 February 2025**
 
 - Sample Java Maven web application used for practicing Jenkins CI/CD builds.
 
