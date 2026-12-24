@@ -13,3 +13,7 @@ Sample Java Maven web application used for practicing **Jenkins CI/CD** build an
 ## Live Release Notes
 Deployed automatically via [`devendra0905/CentralGitHubWorkflow`](https://github.com/devendra0905/CentralGitHubWorkflow):
 👉 [https://devendra0905.github.io/JenkinsTestRepository/](https://devendra0905.github.io/JenkinsTestRepository/)
+
+---
+
+For any query, please contact: [singh.devops2107@gmail.com](mailto:singh.devops2107@gmail.com)
