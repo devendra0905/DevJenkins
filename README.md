@@ -3,7 +3,7 @@
 Sample Java Maven web application used for practicing **Jenkins CI/CD** build and deployments with automated **GitHub Pages (`gh-pages`)** release notes publishing and deployments.
 
 ## Repository Structure
-- `.github/workflows/` — Central reusable workflow deployment connected to CentralGitHubWorkflow
+- `.github/` — Centralized configuration and reusable GitHub Actions workflows connected to `CentralGitHubWorkflow`.
 - `src/main/webapp/` — Web application source files (`web.xml`, etc.)
 - `pom.xml` — Maven project configuration and build dependencies
 - `index.html` – Sample web page used for Jenkins build and deployment demos.
